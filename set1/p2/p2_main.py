@@ -1,8 +1,8 @@
 
-# Name: YOUR FULL NAME
-# Section: IV-BSIT __
+# Name: MARIE ANTHONETTE RODRIGUEZA
+# Section: IV-BSIT B
 # Activity: P2 - Main Program
-# Date: November 2026
+# Date: November 25, 2026
 
 import set1.p2.student_utils as student_utils
 from datetime import datetime
