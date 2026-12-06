@@ -1,7 +1,7 @@
-# Name: YOUR FULL NAME
-# Section: IV-BSIT __
+# Name: MARIE ANTHONETTE RODRIGUEZA
+# Section: IV-BSIT B
 # Activity: P4 - Safe Menu Program
-# Date: November 2026
+# Date: November 29, 2026
 
 def divide_numbers():
     try:
