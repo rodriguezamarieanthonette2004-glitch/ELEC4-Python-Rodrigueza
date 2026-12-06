@@ -1,8 +1,8 @@
 
-# Name: YOUR FULL NAME
-# Section: IV-BSIT __
+# Name: MARIE ANTHONETTE RODRIGUEZA
+# Section: IV-BSIT B
 # Activity: P1 - Student Grade Calculator
-# Date: November 2026
+# Date: November 25, 2026
 
 grades = []
 
