@@ -1,8 +1,8 @@
 
-# Name: YOUR FULL NAME
-# Section: IV-BSIT __
+# Name: MARIE ANTHONETTE RODRIGUEZA
+# Section: IV-BSIT B
 # Activity: P3 - Student Record Manager
-# Date: November 2026
+# Date: November 28, 2026
 
 students = []
 student_set = set()
